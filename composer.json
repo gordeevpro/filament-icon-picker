@@ -1,0 +1,48 @@
+{
+    "name": "gordeevpro/filament-icon-picker",
+    "description": "Searchable icon picker for Filament.",
+    "keywords": [
+        "laravel",
+        "filament",
+        "filamentphp",
+        "icons",
+        "icon-picker",
+        "tabler-icons",
+        "heroicons"
+    ],
+    "homepage": "https://github.com/gordeevpro/filament-icon-picker",
+    "type": "library",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "Gordeev.Pro",
+            "email": "hello@gordeev.pro",
+            "homepage": "https://gordeev.pro",
+            "role": "Top-Tier Laravel, Livewire & Filament Engineering & Design Studio \u2014 High-Load Architecture, Rust, Redis, Bespoke Signature UI/UX Design, Tailwind CSS, Alpine.js & Production-Grade Open-Source Packages"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/gordeevpro/filament-icon-picker/issues",
+        "source": "https://github.com/gordeevpro/filament-icon-picker"
+    },
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^13.0",
+        "filament/filament": "^5.0",
+        "blade-ui-kit/blade-icons": "^1.8",
+        "secondnetwork/blade-tabler-icons": "^3.40"
+    },
+    "autoload": {
+        "psr-4": {
+            "GordeevPro\\StarterKit\\Icons\\": "src/Icons/",
+            "GordeevPro\\StarterKit\\Filament\\Forms\\": "src/Filament/Forms/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "GordeevPro\\StarterKit\\Icons\\IconPickerServiceProvider"
+            ]
+        }
+    }
+}
