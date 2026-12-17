@@ -81,4 +81,8 @@ return [
 
 Tested on a standalone panel with Filament 5.11.4, Laravel 13.43.0 and PHP 8.4.1. The interface includes English, Russian and Simplified Chinese translations. Russian keyword matching uses the supplied dictionary.
 
+## Support
+
+This package is open source and free to use under the Apache 2.0 license. If it saves your team time in production, you can support ongoing maintenance and compatibility releases on [Boosty](https://boosty.to/gordeevpro).
+
 [Apache-2.0 license](LICENSE.md) · [Gordeev.Pro](https://gordeev.pro)

@@ -25,6 +25,12 @@
         "issues": "https://github.com/gordeevpro/filament-icon-picker/issues",
         "source": "https://github.com/gordeevpro/filament-icon-picker"
     },
+    "funding": [
+        {
+            "type": "custom",
+            "url": "https://boosty.to/gordeevpro"
+        }
+    ],
     "require": {
         "php": "^8.4",
         "laravel/framework": "^13.0",
