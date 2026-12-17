@@ -83,6 +83,8 @@ Tested on a standalone panel with Filament 5.11.4, Laravel 13.43.0 and PHP 8.4.1
 
 ## Support
 
-This package is open source and free to use under the Apache 2.0 license. If it saves your team time in production, you can support ongoing maintenance and compatibility releases on [Boosty](https://boosty.to/gordeevpro).
+This package is open source and free to use under the Apache 2.0 license. If it saves your team time in production, you can support ongoing maintenance and compatibility releases on Boosty:
+
+[![Support on Boosty](https://img.shields.io/badge/Support_on-Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/gordeevpro)
 
 [Apache-2.0 license](LICENSE.md) · [Gordeev.Pro](https://gordeev.pro)
